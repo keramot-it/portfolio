@@ -39,11 +39,21 @@ const About = () => {
           </div>
 
           <p>
-            I am <strong>Md. Keramot Ali</strong>, a DevOps Engineer and Cloud Specialist with over 9 years of experience in IT, including 2.6 years in DevOps and 3.8 years in System Engineering. 
-            I specialize in <strong>AWS Cloud</strong> (EC2, S3, RDS, VPC, Route 53, CloudWatch), <strong>CI/CD pipelines</strong> (GitHub Actions, Jenkins, Docker, AWS CodePipeline), 
-            and <strong>server management</strong> (Nginx, Apache, IIS). I have hands-on expertise in <strong>containerization</strong>, <strong>infrastructure automation</strong>, 
-            and <strong>monitoring solutions</strong> using Prometheus and Grafana. Beyond DevOps, I also have experience in networking (MikroTik, Cisco), hosting platforms (Xserver, Contabo, Kusanagi), and WordPress optimization. 
-            My passion lies in automating workflows, enhancing system reliability, and ensuring smooth delivery pipelines for businesses. 
+            I am <strong>Md. Keramot Ali</strong>, a DevOps Engineer and Cloud Specialist with over 9 years of IT experience, 
+            including 2.6 years in DevOps and 3.8 years in System Engineering.
+          </p>
+
+          <p>
+            I specialize in <strong>AWS Cloud</strong> (EC2, S3, RDS, VPC, Route 53, CloudWatch), <strong>CI/CD pipelines</strong> 
+            (GitHub Actions, Jenkins, Docker, AWS CodePipeline), and <strong>server management</strong> (Nginx, Apache, IIS). 
+            I have hands-on expertise in <strong>containerization</strong>, <strong>infrastructure automation</strong>, and 
+            <strong>monitoring solutions</strong> using Prometheus and Grafana.
+          </p>
+
+          <p>
+            Beyond DevOps, I also have experience in networking (MikroTik, Cisco), hosting platforms (Xserver, Contabo, Kusanagi), 
+            and WordPress optimization. My passion lies in automating workflows, enhancing system reliability, 
+            and ensuring smooth delivery pipelines for businesses.
           </p>
           <a href="#contact" className="btn btn-primary">
             Let's Talk

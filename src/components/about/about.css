@@ -67,6 +67,12 @@
     color: var(--color-light);
 }
 
+.about__content p {
+  text-align: justify;
+  text-justify: inter-word;
+  line-height: 1.6;
+}
+
 /*===== Media Query(MEDIUM DEVICES)===*/
 @media screen and (max-width: 1024px){
    .about__container{
