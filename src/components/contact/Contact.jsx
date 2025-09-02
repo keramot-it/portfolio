@@ -15,10 +15,10 @@ const Contact = () => {
 
     emailjs
       .sendForm(
-        "service_h3lvxgf",
-        "template_rcekqso",
+        "service_b4fd8rr",
+        "template_w97b7v7",
         form.current,
-        "gm6Y-RACye7UtX1Ag"
+        "tO5iYc6S3p_dcNW3x"
       )
       .then(
         (result) => {
